@@ -3,15 +3,15 @@
   "teams": [
     {
       "team": "Boston",
-      "probability": 0.11699999999999999
+      "probability": 0.11800000000000001
     },
     {
       "team": "New York",
-      "probability": 0.094
+      "probability": 0.092
     },
     {
       "team": "Philadelphia",
-      "probability": 0.046
+      "probability": 0.044000000000000004
     },
     {
       "team": "Toronto",
@@ -23,7 +23,7 @@
     },
     {
       "team": "Detroit",
-      "probability": 0.073
+      "probability": 0.07400000000000001
     },
     {
       "team": "Cleveland",
@@ -63,11 +63,11 @@
     },
     {
       "team": "Minnesota",
-      "probability": 0.124
+      "probability": 0.126
     },
     {
       "team": "Portland",
-      "probability": 0.071
+      "probability": 0.07200000000000001
     },
     {
       "team": "Okla City",
@@ -83,7 +83,7 @@
     },
     {
       "team": "LA Lakers",
-      "probability": 0.02
+      "probability": 0.019
     },
     {
       "team": "Golden State",
@@ -103,25 +103,25 @@
     },
     {
       "team": "San Antonio",
-      "probability": 0.317
+      "probability": 0.314
     },
     {
       "team": "Houston",
-      "probability": 0.06
+      "probability": 0.061
     },
     {
       "team": "Memphis",
-      "probability": 0.012
+      "probability": 0.011000000000000001
     },
     {
       "team": "Dallas",
-      "probability": 0.002
+      "probability": 0.001
     },
     {
       "team": "New Orleans",
       "probability": 0.0
     }
   ],
-  "probability_sum": 1.002,
+  "probability_sum": 0.998,
   "suspect": false
 }
