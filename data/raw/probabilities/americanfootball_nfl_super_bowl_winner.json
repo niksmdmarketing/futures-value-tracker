@@ -3,7 +3,7 @@
   "teams": [
     {
       "team": "Buffalo",
-      "probability": 0.207
+      "probability": 0.205
     },
     {
       "team": "New England",
@@ -19,11 +19,11 @@
     },
     {
       "team": "Cincinnati",
-      "probability": 0.069
+      "probability": 0.07200000000000001
     },
     {
       "team": "Pittsburgh",
-      "probability": 0.013000000000000001
+      "probability": 0.012
     },
     {
       "team": "Cleveland",
@@ -35,11 +35,11 @@
     },
     {
       "team": "Jacksonville",
-      "probability": 0.126
+      "probability": 0.11900000000000001
     },
     {
       "team": "Houston",
-      "probability": 0.006999999999999999
+      "probability": 0.008
     },
     {
       "team": "Indianapolis",
@@ -50,12 +50,12 @@
       "probability": 0.0
     },
     {
-      "team": "Denver",
-      "probability": 0.034
+      "team": "Kansas City",
+      "probability": 0.086
     },
     {
-      "team": "Kansas City",
-      "probability": 0.071
+      "team": "Denver",
+      "probability": 0.032
     },
     {
       "team": "Las Vegas",
@@ -83,19 +83,19 @@
     },
     {
       "team": "Chicago",
-      "probability": 0.064
+      "probability": 0.065
     },
     {
       "team": "Detroit",
-      "probability": 0.052000000000000005
+      "probability": 0.055
     },
     {
       "team": "Minnesota",
-      "probability": 0.035
+      "probability": 0.034
     },
     {
       "team": "Green Bay",
-      "probability": 0.006
+      "probability": 0.006999999999999999
     },
     {
       "team": "Carolina",
@@ -115,21 +115,21 @@
     },
     {
       "team": "San Francisco",
-      "probability": 0.192
+      "probability": 0.195
     },
     {
       "team": "LA Rams",
-      "probability": 0.057
+      "probability": 0.039
     },
     {
       "team": "Seattle",
-      "probability": 0.021
+      "probability": 0.023
     },
     {
       "team": "Arizona",
       "probability": 0.0
     }
   ],
-  "probability_sum": 1.0010000000000001,
+  "probability_sum": 0.999,
   "suspect": false
 }
