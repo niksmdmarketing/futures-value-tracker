@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T02:49:28.329876+00:00",
-  "generated_at_melbourne": "2026-12-05T13:49:28.329876+11:00",
+  "generated_at": "2026-12-05T11:40:05.946694+00:00",
+  "generated_at_melbourne": "2026-12-05T22:40:05.946694+11:00",
   "odds_fetched_at": "2026-12-04T05:40:19.565611+00:00",
-  "probabilities_fetched_at": "2026-12-05T02:49:28.195874+00:00",
+  "probabilities_fetched_at": "2026-12-05T11:40:05.795436+00:00",
   "competitions": [
     {
       "key": "americanfootball_nfl_super_bowl_winner",
       "name": "NFL Super Bowl",
       "commence_time": "2027-02-14T23:35:00Z",
-      "days_to_event": 71.86494988569444,
+      "days_to_event": 71.49645895030093,
       "bookmaker_overround": {
         "unibet": 1.1986648826236168,
         "tab": 1.2475291612286508,
@@ -27,7 +27,7 @@
       "key": "basketball_nba_championship_winner",
       "name": "NBA Championship",
       "commence_time": "2027-06-19T00:40:00Z",
-      "days_to_event": 195.91008877458336,
+      "days_to_event": 195.5415978391898,
       "bookmaker_overround": {
         "sportsbet": 1.1660604787012787,
         "unibet": 1.232345216431573
@@ -36,7 +36,7 @@
         "sportsbet": "2026-12-04T05:38:58Z",
         "unibet": "2026-12-04T05:35:37Z"
       },
-      "probability_sum": 1.0
+      "probability_sum": 0.999
     }
   ],
   "teams": [
@@ -54,7 +54,7 @@
       "best_price": 251.0,
       "best_bookmaker": "sportsbet",
       "edge": 1.008,
-      "annualised_edge": 2.665041796459113
+      "annualised_edge": 2.6740233973018137
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -70,14 +70,14 @@
       "best_price": 13.0,
       "best_bookmaker": "sportsbet",
       "edge": 0.9629999999999999,
-      "annualised_edge": 2.5134977601205684
+      "annualised_edge": 2.521827719170217
     },
     {
       "competition_key": "basketball_nba_championship_winner",
       "competition_name": "NBA Championship",
       "team": "Detroit Pistons",
-      "model_probability": 0.08,
-      "fair_odds": 12.5,
+      "model_probability": 0.08199999999999999,
+      "fair_odds": 12.195121951219514,
       "prices": {
         "sportsbet": 20.0,
         "tab": null,
@@ -85,31 +85,15 @@
       },
       "best_price": 21.0,
       "best_bookmaker": "unibet",
-      "edge": 0.6799999999999999,
-      "annualised_edge": 1.6288973184631077
-    },
-    {
-      "competition_key": "basketball_nba_championship_winner",
-      "competition_name": "NBA Championship",
-      "team": "Portland Trail Blazers",
-      "model_probability": 0.05,
-      "fair_odds": 20.0,
-      "prices": {
-        "sportsbet": 31.0,
-        "tab": null,
-        "unibet": 31.0
-      },
-      "best_price": 31.0,
-      "best_bookmaker": "sportsbet",
-      "edge": 0.55,
-      "annualised_edge": 1.2625954160633106
+      "edge": 0.7219999999999998,
+      "annualised_edge": 1.7579218214131722
     },
     {
       "competition_key": "basketball_nba_championship_winner",
       "competition_name": "NBA Championship",
       "team": "Atlanta Hawks",
-      "model_probability": 0.01,
-      "fair_odds": 100.0,
+      "model_probability": 0.011000000000000001,
+      "fair_odds": 90.9090909090909,
       "prices": {
         "sportsbet": 151.0,
         "tab": null,
@@ -117,15 +101,31 @@
       },
       "best_price": 151.0,
       "best_bookmaker": "sportsbet",
-      "edge": 0.51,
-      "annualised_edge": 1.1550228111411651
+      "edge": 0.6610000000000003,
+      "annualised_edge": 1.5783642455465827
+    },
+    {
+      "competition_key": "basketball_nba_championship_winner",
+      "competition_name": "NBA Championship",
+      "team": "Portland Trail Blazers",
+      "model_probability": 0.049,
+      "fair_odds": 20.408163265306122,
+      "prices": {
+        "sportsbet": 31.0,
+        "tab": null,
+        "unibet": 31.0
+      },
+      "best_price": 31.0,
+      "best_bookmaker": "sportsbet",
+      "edge": 0.5190000000000001,
+      "annualised_edge": 1.1822155559104974
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
       "competition_name": "NFL Super Bowl",
       "team": "Jacksonville Jaguars",
-      "model_probability": 0.11900000000000001,
-      "fair_odds": 8.403361344537814,
+      "model_probability": 0.121,
+      "fair_odds": 8.264462809917356,
       "prices": {
         "sportsbet": 11.0,
         "tab": 11.0,
@@ -133,47 +133,15 @@
       },
       "best_price": 12.5,
       "best_bookmaker": "betfair_ex_au",
-      "edge": 0.48750000000000004,
-      "annualised_edge": 6.514567336037895
-    },
-    {
-      "competition_key": "americanfootball_nfl_super_bowl_winner",
-      "competition_name": "NFL Super Bowl",
-      "team": "New England Patriots",
-      "model_probability": 0.013000000000000001,
-      "fair_odds": 76.92307692307692,
-      "prices": {
-        "sportsbet": 81.0,
-        "tab": 81.0,
-        "unibet": 101.0
-      },
-      "best_price": 101.0,
-      "best_bookmaker": "unibet",
-      "edge": 0.31300000000000017,
-      "annualised_edge": 2.98715500882534
-    },
-    {
-      "competition_key": "americanfootball_nfl_super_bowl_winner",
-      "competition_name": "NFL Super Bowl",
-      "team": "Detroit Lions",
-      "model_probability": 0.055,
-      "fair_odds": 18.181818181818183,
-      "prices": {
-        "sportsbet": 23.0,
-        "tab": 19.0,
-        "unibet": 21.0
-      },
-      "best_price": 23.0,
-      "best_bookmaker": "betfair_ex_au",
-      "edge": 0.2649999999999999,
-      "annualised_edge": 2.300006714871414
+      "edge": 0.5125,
+      "annualised_edge": 7.267448831633088
     },
     {
       "competition_key": "basketball_nba_championship_winner",
       "competition_name": "NBA Championship",
       "team": "Boston Celtics",
-      "model_probability": 0.125,
-      "fair_odds": 8.0,
+      "model_probability": 0.127,
+      "fair_odds": 7.874015748031496,
       "prices": {
         "sportsbet": 10.0,
         "tab": null,
@@ -181,8 +149,56 @@
       },
       "best_price": 10.0,
       "best_bookmaker": "sportsbet",
-      "edge": 0.25,
-      "annualised_edge": 0.5154897469678672
+      "edge": 0.27,
+      "annualised_edge": 0.5622880672142307
+    },
+    {
+      "competition_key": "americanfootball_nfl_super_bowl_winner",
+      "competition_name": "NFL Super Bowl",
+      "team": "Detroit Lions",
+      "model_probability": 0.054000000000000006,
+      "fair_odds": 18.518518518518515,
+      "prices": {
+        "sportsbet": 23.0,
+        "tab": 19.0,
+        "unibet": 21.0
+      },
+      "best_price": 23.0,
+      "best_bookmaker": "betfair_ex_au",
+      "edge": 0.24200000000000021,
+      "annualised_edge": 2.023463088448164
+    },
+    {
+      "competition_key": "basketball_nba_championship_winner",
+      "competition_name": "NBA Championship",
+      "team": "San Antonio Spurs",
+      "model_probability": 0.327,
+      "fair_odds": 3.058103975535168,
+      "prices": {
+        "sportsbet": 3.75,
+        "tab": null,
+        "unibet": 3.6
+      },
+      "best_price": 3.75,
+      "best_bookmaker": "sportsbet",
+      "edge": 0.22625000000000006,
+      "annualised_edge": 0.46333085390352724
+    },
+    {
+      "competition_key": "americanfootball_nfl_super_bowl_winner",
+      "competition_name": "NFL Super Bowl",
+      "team": "New England Patriots",
+      "model_probability": 0.012,
+      "fair_odds": 83.33333333333333,
+      "prices": {
+        "sportsbet": 81.0,
+        "tab": 81.0,
+        "unibet": 101.0
+      },
+      "best_price": 101.0,
+      "best_bookmaker": "unibet",
+      "edge": 0.21199999999999997,
+      "annualised_edge": 1.6686598853175405
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -198,30 +214,14 @@
       "best_price": 101.0,
       "best_bookmaker": "unibet",
       "edge": 0.21199999999999997,
-      "annualised_edge": 1.6552620520076369
-    },
-    {
-      "competition_key": "basketball_nba_championship_winner",
-      "competition_name": "NBA Championship",
-      "team": "San Antonio Spurs",
-      "model_probability": 0.321,
-      "fair_odds": 3.115264797507788,
-      "prices": {
-        "sportsbet": 3.75,
-        "tab": null,
-        "unibet": 3.6
-      },
-      "best_price": 3.75,
-      "best_bookmaker": "sportsbet",
-      "edge": 0.2037500000000001,
-      "annualised_edge": 0.4126908923356596
+      "annualised_edge": 1.6686598853175405
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
       "competition_name": "NFL Super Bowl",
       "team": "Buffalo Bills",
-      "model_probability": 0.205,
-      "fair_odds": 4.878048780487805,
+      "model_probability": 0.21,
+      "fair_odds": 4.761904761904762,
       "prices": {
         "sportsbet": 5.5,
         "tab": 5.25,
@@ -229,8 +229,8 @@
       },
       "best_price": 5.5,
       "best_bookmaker": "unibet",
-      "edge": 0.12749999999999995,
-      "annualised_edge": 0.8394943214059671
+      "edge": 0.15500000000000003,
+      "annualised_edge": 1.0868454546884925
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -246,7 +246,7 @@
       "best_price": 75.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": 0.04999999999999982,
-      "annualised_edge": 0.2812085745911259
+      "annualised_edge": 0.28284594709880495
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -262,7 +262,7 @@
       "best_price": 510.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": 0.020000000000000018,
-      "annualised_edge": 0.10580875336530693
+      "annualised_edge": 0.10638212132230973
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -278,7 +278,7 @@
       "best_price": 15.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.040000000000000036,
-      "annualised_edge": -0.0732351746959421
+      "annualised_edge": -0.07336799251744652
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -294,14 +294,14 @@
       "best_price": 4.9,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.04449999999999987,
-      "annualised_edge": -0.20641718633350425
+      "annualised_edge": -0.20736224487893384
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
       "competition_name": "NFL Super Bowl",
       "team": "Kansas City Chiefs",
-      "model_probability": 0.086,
-      "fair_odds": 11.627906976744187,
+      "model_probability": 0.085,
+      "fair_odds": 11.76470588235294,
       "prices": {
         "sportsbet": 10.0,
         "tab": 10.0,
@@ -309,24 +309,8 @@
       },
       "best_price": 11.0,
       "best_bookmaker": "betfair_ex_au",
-      "edge": -0.05400000000000005,
-      "annualised_edge": -0.2456866748231027
-    },
-    {
-      "competition_key": "americanfootball_nfl_super_bowl_winner",
-      "competition_name": "NFL Super Bowl",
-      "team": "Cincinnati Bengals",
-      "model_probability": 0.07200000000000001,
-      "fair_odds": 13.888888888888888,
-      "prices": {
-        "sportsbet": 11.0,
-        "tab": 11.0,
-        "unibet": 10.5
-      },
-      "best_price": 12.5,
-      "best_bookmaker": "betfair_ex_au",
-      "edge": -0.09999999999999987,
-      "annualised_edge": -0.41440274794188103
+      "edge": -0.06499999999999995,
+      "annualised_edge": -0.29044027713017817
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -342,46 +326,30 @@
       "best_price": 22.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.14200000000000002,
-      "annualised_edge": -0.540607542478263
+      "annualised_edge": -0.5424455698008047
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
       "competition_name": "NFL Super Bowl",
-      "team": "Minnesota Vikings",
-      "model_probability": 0.034,
-      "fair_odds": 29.41176470588235,
+      "team": "Cincinnati Bengals",
+      "model_probability": 0.068,
+      "fair_odds": 14.705882352941176,
       "prices": {
-        "sportsbet": 19.0,
-        "tab": 19.0,
-        "unibet": 20.0
+        "sportsbet": 11.0,
+        "tab": 11.0,
+        "unibet": 10.5
       },
-      "best_price": 24.0,
+      "best_price": 12.5,
       "best_bookmaker": "betfair_ex_au",
-      "edge": -0.18399999999999994,
-      "annualised_edge": -0.6439779694319991
-    },
-    {
-      "competition_key": "americanfootball_nfl_super_bowl_winner",
-      "competition_name": "NFL Super Bowl",
-      "team": "Seattle Seahawks",
-      "model_probability": 0.023,
-      "fair_odds": 43.47826086956522,
-      "prices": {
-        "sportsbet": 23.0,
-        "tab": 23.0,
-        "unibet": 21.0
-      },
-      "best_price": 34.0,
-      "best_bookmaker": "betfair_ex_au",
-      "edge": -0.21799999999999997,
-      "annualised_edge": -0.7131861029743067
+      "edge": -0.1499999999999999,
+      "annualised_edge": -0.5638125417179114
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
       "competition_name": "NFL Super Bowl",
       "team": "Carolina Panthers",
-      "model_probability": 0.012,
-      "fair_odds": 83.33333333333333,
+      "model_probability": 0.013000000000000001,
+      "fair_odds": 76.92307692307692,
       "prices": {
         "sportsbet": 36.0,
         "tab": 41.0,
@@ -389,8 +357,56 @@
       },
       "best_price": 65.0,
       "best_bookmaker": "betfair_ex_au",
-      "edge": -0.21999999999999997,
-      "annualised_edge": -0.7168923460413286
+      "edge": -0.15499999999999992,
+      "annualised_edge": -0.5767541792056108
+    },
+    {
+      "competition_key": "americanfootball_nfl_super_bowl_winner",
+      "competition_name": "NFL Super Bowl",
+      "team": "Minnesota Vikings",
+      "model_probability": 0.033,
+      "fair_odds": 30.3030303030303,
+      "prices": {
+        "sportsbet": 19.0,
+        "tab": 19.0,
+        "unibet": 20.0
+      },
+      "best_price": 24.0,
+      "best_bookmaker": "betfair_ex_au",
+      "edge": -0.20799999999999996,
+      "annualised_edge": -0.6959275526385791
+    },
+    {
+      "competition_key": "americanfootball_nfl_super_bowl_winner",
+      "competition_name": "NFL Super Bowl",
+      "team": "Seattle Seahawks",
+      "model_probability": 0.022000000000000002,
+      "fair_odds": 45.45454545454545,
+      "prices": {
+        "sportsbet": 23.0,
+        "tab": 23.0,
+        "unibet": 21.0
+      },
+      "best_price": 34.0,
+      "best_bookmaker": "betfair_ex_au",
+      "edge": -0.2519999999999999,
+      "annualised_edge": -0.7728833350120936
+    },
+    {
+      "competition_key": "americanfootball_nfl_super_bowl_winner",
+      "competition_name": "NFL Super Bowl",
+      "team": "Chicago Bears",
+      "model_probability": 0.067,
+      "fair_odds": 14.925373134328357,
+      "prices": {
+        "sportsbet": 9.0,
+        "tab": 8.5,
+        "unibet": 9.0
+      },
+      "best_price": 11.0,
+      "best_bookmaker": "betfair_ex_au",
+      "edge": -0.2629999999999999,
+      "annualised_edge": -0.7894273712118911
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -406,39 +422,7 @@
       "best_price": 23.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.264,
-      "annualised_edge": -0.7891972496316557
-    },
-    {
-      "competition_key": "americanfootball_nfl_super_bowl_winner",
-      "competition_name": "NFL Super Bowl",
-      "team": "Chicago Bears",
-      "model_probability": 0.065,
-      "fair_odds": 15.384615384615383,
-      "prices": {
-        "sportsbet": 9.0,
-        "tab": 8.5,
-        "unibet": 9.0
-      },
-      "best_price": 11.0,
-      "best_bookmaker": "betfair_ex_au",
-      "edge": -0.2849999999999999,
-      "annualised_edge": -0.8180196046872308
-    },
-    {
-      "competition_key": "basketball_nba_championship_winner",
-      "competition_name": "NBA Championship",
-      "team": "Philadelphia 76ers",
-      "model_probability": 0.07200000000000001,
-      "fair_odds": 13.888888888888888,
-      "prices": {
-        "sportsbet": 9.0,
-        "tab": null,
-        "unibet": 9.0
-      },
-      "best_price": 9.0,
-      "best_bookmaker": "sportsbet",
-      "edge": -0.35199999999999987,
-      "annualised_edge": -0.5543996979701185
+      "annualised_edge": -0.7908819366037947
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -454,14 +438,14 @@
       "best_price": 90.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.3700000000000001,
-      "annualised_edge": -0.904312224221934
+      "annualised_edge": -0.905462563920836
     },
     {
       "competition_key": "basketball_nba_championship_winner",
       "competition_name": "NBA Championship",
       "team": "Los Angeles Lakers",
-      "model_probability": 0.027000000000000003,
-      "fair_odds": 37.03703703703703,
+      "model_probability": 0.026000000000000002,
+      "fair_odds": 38.46153846153846,
       "prices": {
         "sportsbet": 23.0,
         "tab": null,
@@ -469,8 +453,24 @@
       },
       "best_price": 23.0,
       "best_bookmaker": "sportsbet",
-      "edge": -0.3789999999999999,
-      "annualised_edge": -0.588368073582886
+      "edge": -0.4019999999999999,
+      "annualised_edge": -0.617009426319602
+    },
+    {
+      "competition_key": "basketball_nba_championship_winner",
+      "competition_name": "NBA Championship",
+      "team": "Philadelphia 76ers",
+      "model_probability": 0.062,
+      "fair_odds": 16.129032258064516,
+      "prices": {
+        "sportsbet": 9.0,
+        "tab": null,
+        "unibet": 9.0
+      },
+      "best_price": 9.0,
+      "best_bookmaker": "sportsbet",
+      "edge": -0.44199999999999995,
+      "annualised_edge": -0.6634382671772022
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -486,7 +486,7 @@
       "best_price": 130.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.48,
-      "annualised_edge": -0.9638931830747923
+      "annualised_edge": -0.9645059909830106
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -502,7 +502,7 @@
       "best_price": 34.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.524,
-      "annualised_edge": -0.7491872235364667
+      "annualised_edge": -0.7498400667522069
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -518,14 +518,14 @@
       "best_price": 450.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.55,
-      "annualised_edge": -0.9826748741960972
+      "annualised_edge": -0.983033253164005
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
       "competition_name": "NFL Super Bowl",
       "team": "Houston Texans",
-      "model_probability": 0.008,
-      "fair_odds": 125.0,
+      "model_probability": 0.006999999999999999,
+      "fair_odds": 142.85714285714286,
       "prices": {
         "sportsbet": 36.0,
         "tab": 34.0,
@@ -533,8 +533,8 @@
       },
       "best_price": 55.0,
       "best_bookmaker": "betfair_ex_au",
-      "edge": -0.56,
-      "annualised_edge": -0.9845436670015603
+      "edge": -0.615,
+      "annualised_edge": -0.9923490441134591
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -550,7 +550,7 @@
       "best_price": 10.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.62,
-      "annualised_edge": -0.8351477024961336
+      "annualised_edge": -0.8357067773225533
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -566,7 +566,7 @@
       "best_price": 56.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.6639999999999999,
-      "annualised_edge": -0.8689240794110258
+      "annualised_edge": -0.8694250341143716
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -582,7 +582,7 @@
       "best_price": 280.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.72,
-      "annualised_edge": -0.9984435626437929
+      "annualised_edge": -0.9984945720895264
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -598,7 +598,7 @@
       "best_price": 46.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.77,
-      "annualised_edge": -0.9353102589384558
+      "annualised_edge": -0.9356431949188033
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -614,7 +614,7 @@
       "best_price": 226.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.774,
-      "annualised_edge": -0.9373905746345459
+      "annualised_edge": -0.9377166405313476
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -630,7 +630,23 @@
       "best_price": 26.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.792,
-      "annualised_edge": -0.9463605766778066
+      "annualised_edge": -0.9466554740973563
+    },
+    {
+      "competition_key": "basketball_nba_championship_winner",
+      "competition_name": "NBA Championship",
+      "team": "Oklahoma City Thunder",
+      "model_probability": 0.015,
+      "fair_odds": 66.66666666666667,
+      "prices": {
+        "sportsbet": 8.5,
+        "tab": null,
+        "unibet": 8.0
+      },
+      "best_price": 8.5,
+      "best_bookmaker": "sportsbet",
+      "edge": -0.8725,
+      "annualised_edge": -0.9786038360311827
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -646,14 +662,14 @@
       "best_price": 126.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.874,
-      "annualised_edge": -0.9789185363775671
+      "annualised_edge": -0.9790713019565059
     },
     {
       "competition_key": "basketball_nba_championship_winner",
       "competition_name": "NBA Championship",
       "team": "Denver Nuggets",
-      "model_probability": 0.004,
-      "fair_odds": 250.0,
+      "model_probability": 0.003,
+      "fair_odds": 333.3333333333333,
       "prices": {
         "sportsbet": 26.0,
         "tab": null,
@@ -661,24 +677,8 @@
       },
       "best_price": 31.0,
       "best_bookmaker": "unibet",
-      "edge": -0.876,
-      "annualised_edge": -0.9795377050032781
-    },
-    {
-      "competition_key": "basketball_nba_championship_winner",
-      "competition_name": "NBA Championship",
-      "team": "Oklahoma City Thunder",
-      "model_probability": 0.013999999999999999,
-      "fair_odds": 71.42857142857143,
-      "prices": {
-        "sportsbet": 8.5,
-        "tab": null,
-        "unibet": 8.0
-      },
-      "best_price": 8.5,
-      "best_bookmaker": "sportsbet",
-      "edge": -0.881,
-      "annualised_edge": -0.981048135116056
+      "edge": -0.907,
+      "annualised_edge": -0.9881270281169707
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -694,7 +694,7 @@
       "best_price": 81.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.919,
-      "annualised_edge": -0.9907445205682368
+      "annualised_edge": -0.9908258323181799
     }
   ],
   "unmatched": []
