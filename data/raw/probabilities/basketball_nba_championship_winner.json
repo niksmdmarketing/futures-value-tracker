@@ -3,11 +3,11 @@
   "teams": [
     {
       "team": "Boston",
-      "probability": 0.179
+      "probability": 0.177
     },
     {
       "team": "Philadelphia",
-      "probability": 0.057999999999999996
+      "probability": 0.042
     },
     {
       "team": "New York",
@@ -23,15 +23,15 @@
     },
     {
       "team": "Detroit",
-      "probability": 0.065
+      "probability": 0.08
     },
     {
       "team": "Cleveland",
-      "probability": 0.003
+      "probability": 0.001
     },
     {
       "team": "Indiana",
-      "probability": 0.002
+      "probability": 0.001
     },
     {
       "team": "Chicago",
@@ -42,12 +42,12 @@
       "probability": 0.0
     },
     {
-      "team": "Atlanta",
-      "probability": 0.008
+      "team": "Miami",
+      "probability": 0.015
     },
     {
-      "team": "Miami",
-      "probability": 0.006999999999999999
+      "team": "Atlanta",
+      "probability": 0.008
     },
     {
       "team": "Orlando",
@@ -63,19 +63,19 @@
     },
     {
       "team": "Minnesota",
-      "probability": 0.121
+      "probability": 0.11699999999999999
     },
     {
       "team": "Portland",
-      "probability": 0.034
+      "probability": 0.018000000000000002
     },
     {
       "team": "Okla City",
-      "probability": 0.012
+      "probability": 0.016
     },
     {
       "team": "Denver",
-      "probability": 0.004
+      "probability": 0.003
     },
     {
       "team": "Utah",
@@ -87,7 +87,7 @@
     },
     {
       "team": "Golden State",
-      "probability": 0.006
+      "probability": 0.005
     },
     {
       "team": "Phoenix",
@@ -103,11 +103,11 @@
     },
     {
       "team": "San Antonio",
-      "probability": 0.36200000000000004
+      "probability": 0.375
     },
     {
       "team": "Houston",
-      "probability": 0.065
+      "probability": 0.066
     },
     {
       "team": "Memphis",
@@ -115,13 +115,13 @@
     },
     {
       "team": "Dallas",
-      "probability": 0.001
+      "probability": 0.002
     },
     {
       "team": "New Orleans",
       "probability": 0.0
     }
   ],
-  "probability_sum": 1.0010000000000001,
+  "probability_sum": 1.0,
   "suspect": false
 }
