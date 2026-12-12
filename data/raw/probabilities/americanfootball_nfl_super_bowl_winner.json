@@ -19,11 +19,11 @@
     },
     {
       "team": "Cincinnati",
-      "probability": 0.040999999999999995
+      "probability": 0.038
     },
     {
       "team": "Pittsburgh",
-      "probability": 0.018000000000000002
+      "probability": 0.017
     },
     {
       "team": "Cleveland",
@@ -39,7 +39,7 @@
     },
     {
       "team": "Houston",
-      "probability": 0.003
+      "probability": 0.002
     },
     {
       "team": "Indianapolis",
@@ -51,11 +51,11 @@
     },
     {
       "team": "Kansas City",
-      "probability": 0.092
+      "probability": 0.107
     },
     {
       "team": "Denver",
-      "probability": 0.059000000000000004
+      "probability": 0.049
     },
     {
       "team": "Las Vegas",
@@ -87,11 +87,11 @@
     },
     {
       "team": "Minnesota",
-      "probability": 0.043
+      "probability": 0.040999999999999995
     },
     {
       "team": "Detroit",
-      "probability": 0.051
+      "probability": 0.05
     },
     {
       "team": "Green Bay",
@@ -115,11 +115,11 @@
     },
     {
       "team": "San Francisco",
-      "probability": 0.205
+      "probability": 0.20600000000000002
     },
     {
       "team": "Seattle",
-      "probability": 0.03
+      "probability": 0.028999999999999998
     },
     {
       "team": "LA Rams",
@@ -130,6 +130,6 @@
       "probability": 0.0
     }
   ],
-  "probability_sum": 1.001,
+  "probability_sum": 0.998,
   "suspect": false
 }
