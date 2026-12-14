@@ -19,15 +19,15 @@
     },
     {
       "team": "Cincinnati",
-      "probability": 0.04
+      "probability": 0.052000000000000005
     },
     {
       "team": "Pittsburgh",
-      "probability": 0.017
+      "probability": 0.018000000000000002
     },
     {
       "team": "Cleveland",
-      "probability": 0.002
+      "probability": 0.003
     },
     {
       "team": "Baltimore",
@@ -35,11 +35,11 @@
     },
     {
       "team": "Jacksonville",
-      "probability": 0.09699999999999999
+      "probability": 0.1
     },
     {
       "team": "Houston",
-      "probability": 0.003
+      "probability": 0.001
     },
     {
       "team": "Indianapolis",
@@ -50,12 +50,12 @@
       "probability": 0.0
     },
     {
-      "team": "Kansas City",
-      "probability": 0.099
-    },
-    {
       "team": "Denver",
       "probability": 0.052000000000000005
+    },
+    {
+      "team": "Kansas City",
+      "probability": 0.076
     },
     {
       "team": "Las Vegas",
@@ -67,11 +67,11 @@
     },
     {
       "team": "NY Giants",
-      "probability": 0.012
+      "probability": 0.008
     },
     {
       "team": "Washington",
-      "probability": 0.002
+      "probability": 0.004
     },
     {
       "team": "Dallas",
@@ -83,7 +83,7 @@
     },
     {
       "team": "Chicago",
-      "probability": 0.083
+      "probability": 0.077
     },
     {
       "team": "Minnesota",
@@ -91,15 +91,15 @@
     },
     {
       "team": "Detroit",
-      "probability": 0.052000000000000005
+      "probability": 0.045
     },
     {
       "team": "Green Bay",
-      "probability": 0.006999999999999999
+      "probability": 0.004
     },
     {
       "team": "Carolina",
-      "probability": 0.011000000000000001
+      "probability": 0.013000000000000001
     },
     {
       "team": "Tampa Bay",
@@ -115,21 +115,21 @@
     },
     {
       "team": "San Francisco",
-      "probability": 0.205
+      "probability": 0.22699999999999998
     },
     {
       "team": "Seattle",
-      "probability": 0.028999999999999998
+      "probability": 0.051
     },
     {
       "team": "LA Rams",
-      "probability": 0.031
+      "probability": 0.015
     },
     {
       "team": "Arizona",
       "probability": 0.0
     }
   ],
-  "probability_sum": 0.998,
+  "probability_sum": 1.002,
   "suspect": false
 }
