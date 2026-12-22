@@ -3,15 +3,15 @@
   "teams": [
     {
       "team": "Boston",
-      "probability": 0.252
+      "probability": 0.258
     },
     {
       "team": "Philadelphia",
-      "probability": 0.024
+      "probability": 0.021
     },
     {
       "team": "New York",
-      "probability": 0.028999999999999998
+      "probability": 0.025
     },
     {
       "team": "Toronto",
@@ -23,15 +23,15 @@
     },
     {
       "team": "Detroit",
-      "probability": 0.049
+      "probability": 0.054000000000000006
     },
     {
       "team": "Indiana",
-      "probability": 0.003
+      "probability": 0.004
     },
     {
       "team": "Cleveland",
-      "probability": 0.001
+      "probability": 0.002
     },
     {
       "team": "Chicago",
@@ -47,31 +47,31 @@
     },
     {
       "team": "Atlanta",
-      "probability": 0.01
+      "probability": 0.011000000000000001
     },
     {
       "team": "Orlando",
-      "probability": 0.002
-    },
-    {
-      "team": "Washington",
-      "probability": 0.0
+      "probability": 0.003
     },
     {
       "team": "Charlotte",
       "probability": 0.0
     },
     {
-      "team": "Minnesota",
-      "probability": 0.081
+      "team": "Washington",
+      "probability": 0.0
     },
     {
-      "team": "Portland",
-      "probability": 0.018000000000000002
+      "team": "Minnesota",
+      "probability": 0.068
     },
     {
       "team": "Okla City",
-      "probability": 0.017
+      "probability": 0.019
+    },
+    {
+      "team": "Portland",
+      "probability": 0.012
     },
     {
       "team": "Denver",
@@ -87,7 +87,7 @@
     },
     {
       "team": "Golden State",
-      "probability": 0.011000000000000001
+      "probability": 0.012
     },
     {
       "team": "Phoenix",
@@ -103,15 +103,15 @@
     },
     {
       "team": "San Antonio",
-      "probability": 0.35
+      "probability": 0.35100000000000003
     },
     {
       "team": "Houston",
-      "probability": 0.063
+      "probability": 0.069
     },
     {
       "team": "Memphis",
-      "probability": 0.008
+      "probability": 0.01
     },
     {
       "team": "Dallas",
@@ -122,6 +122,6 @@
       "probability": 0.0
     }
   ],
-  "probability_sum": 1.0,
+  "probability_sum": 1.0010000000000001,
   "suspect": false
 }
