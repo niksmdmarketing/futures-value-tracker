@@ -7,7 +7,7 @@
     },
     {
       "team": "New England",
-      "probability": 0.022000000000000002
+      "probability": 0.021
     },
     {
       "team": "NY Jets",
@@ -51,7 +51,7 @@
     },
     {
       "team": "Denver",
-      "probability": 0.059000000000000004
+      "probability": 0.06
     },
     {
       "team": "Kansas City",
@@ -83,15 +83,15 @@
     },
     {
       "team": "Chicago",
-      "probability": 0.075
+      "probability": 0.073
     },
     {
       "team": "Detroit",
-      "probability": 0.053
+      "probability": 0.057
     },
     {
       "team": "Minnesota",
-      "probability": 0.036000000000000004
+      "probability": 0.038
     },
     {
       "team": "Green Bay",
@@ -115,11 +115,11 @@
     },
     {
       "team": "San Francisco",
-      "probability": 0.23
+      "probability": 0.228
     },
     {
       "team": "Seattle",
-      "probability": 0.044000000000000004
+      "probability": 0.045
     },
     {
       "team": "LA Rams",
@@ -130,6 +130,6 @@
       "probability": 0.0
     }
   ],
-  "probability_sum": 1.0,
+  "probability_sum": 1.003,
   "suspect": false
 }
