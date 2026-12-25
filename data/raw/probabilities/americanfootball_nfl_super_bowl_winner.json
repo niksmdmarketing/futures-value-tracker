@@ -3,11 +3,11 @@
   "teams": [
     {
       "team": "Buffalo",
-      "probability": 0.21100000000000002
+      "probability": 0.214
     },
     {
       "team": "New England",
-      "probability": 0.022000000000000002
+      "probability": 0.021
     },
     {
       "team": "NY Jets",
@@ -19,7 +19,7 @@
     },
     {
       "team": "Cincinnati",
-      "probability": 0.031
+      "probability": 0.03
     },
     {
       "team": "Pittsburgh",
@@ -35,7 +35,7 @@
     },
     {
       "team": "Jacksonville",
-      "probability": 0.121
+      "probability": 0.11599999999999999
     },
     {
       "team": "Houston",
@@ -51,11 +51,11 @@
     },
     {
       "team": "Denver",
-      "probability": 0.059000000000000004
+      "probability": 0.063
     },
     {
       "team": "Kansas City",
-      "probability": 0.054000000000000006
+      "probability": 0.055
     },
     {
       "team": "Las Vegas",
@@ -67,7 +67,7 @@
     },
     {
       "team": "NY Giants",
-      "probability": 0.009000000000000001
+      "probability": 0.01
     },
     {
       "team": "Washington",
@@ -83,11 +83,11 @@
     },
     {
       "team": "Chicago",
-      "probability": 0.073
+      "probability": 0.071
     },
     {
       "team": "Detroit",
-      "probability": 0.057999999999999996
+      "probability": 0.06
     },
     {
       "team": "Minnesota",
@@ -99,7 +99,7 @@
     },
     {
       "team": "Carolina",
-      "probability": 0.022000000000000002
+      "probability": 0.021
     },
     {
       "team": "Tampa Bay",
@@ -115,21 +115,21 @@
     },
     {
       "team": "San Francisco",
-      "probability": 0.23
+      "probability": 0.228
     },
     {
       "team": "Seattle",
-      "probability": 0.043
+      "probability": 0.045
     },
     {
       "team": "LA Rams",
-      "probability": 0.013999999999999999
+      "probability": 0.013000000000000001
     },
     {
       "team": "Arizona",
       "probability": 0.0
     }
   ],
-  "probability_sum": 1.0010000000000001,
+  "probability_sum": 1.001,
   "suspect": false
 }
