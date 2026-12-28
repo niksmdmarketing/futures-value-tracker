@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T11:00:42.815222+00:00",
-  "generated_at_melbourne": "2026-12-28T22:00:42.815222+11:00",
+  "generated_at": "2026-12-28T22:11:21.384368+00:00",
+  "generated_at_melbourne": "2026-12-29T09:11:21.384368+11:00",
   "odds_fetched_at": "2026-12-04T05:40:19.565611+00:00",
-  "probabilities_fetched_at": "2026-12-28T11:00:42.690376+00:00",
+  "probabilities_fetched_at": "2026-12-28T22:11:21.299810+00:00",
   "competitions": [
     {
       "key": "americanfootball_nfl_super_bowl_winner",
       "name": "NFL Super Bowl",
       "commence_time": "2027-02-14T23:35:00Z",
-      "days_to_event": 48.523810009004634,
+      "days_to_event": 48.058085829074074,
       "bookmaker_overround": {
         "unibet": 1.1986648826236168,
         "tab": 1.2475291612286508,
@@ -27,7 +27,7 @@
       "key": "basketball_nba_championship_winner",
       "name": "NBA Championship",
       "commence_time": "2027-06-19T00:40:00Z",
-      "days_to_event": 172.5689488978935,
+      "days_to_event": 172.10322471796295,
       "bookmaker_overround": {
         "sportsbet": 1.1660604787012787,
         "unibet": 1.232345216431573
@@ -54,7 +54,7 @@
       "best_price": 251.0,
       "best_bookmaker": "sportsbet",
       "edge": 2.514,
-      "annualised_edge": 13.2699828141483
+      "annualised_edge": 13.372999357190858
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -70,7 +70,7 @@
       "best_price": 10.0,
       "best_bookmaker": "sportsbet",
       "edge": 2.3000000000000003,
-      "annualised_edge": 11.494160484758623
+      "annualised_edge": 11.579832291407453
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -86,7 +86,7 @@
       "best_price": 34.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": 1.108,
-      "annualised_edge": 272.0113737293215
+      "annualised_edge": 287.26334817332236
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -102,7 +102,7 @@
       "best_price": 65.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": 0.7550000000000001,
-      "annualised_edge": 67.78157899272384
+      "annualised_edge": 70.6603337886423
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -118,7 +118,7 @@
       "best_price": 12.5,
       "best_bookmaker": "betfair_ex_au",
       "edge": 0.55,
-      "annualised_edge": 26.020310510317717
+      "annualised_edge": 26.897458876745517
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -134,7 +134,7 @@
       "best_price": 23.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": 0.3799999999999999,
-      "annualised_edge": 10.276692386491513
+      "annualised_edge": 10.544583770554203
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -150,7 +150,7 @@
       "best_price": 3.75,
       "best_bookmaker": "sportsbet",
       "edge": 0.3762500000000002,
-      "annualised_edge": 0.9649805576847998
+      "annualised_edge": 0.9685756415657101
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -166,7 +166,7 @@
       "best_price": 5.5,
       "best_bookmaker": "unibet",
       "edge": 0.2925,
-      "annualised_edge": 5.889529577261918
+      "annualised_edge": 6.019599698909318
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -182,7 +182,7 @@
       "best_price": 151.0,
       "best_bookmaker": "sportsbet",
       "edge": 0.20799999999999996,
-      "annualised_edge": 0.49134971332274535
+      "annualised_edge": 0.4929635822650149
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -198,7 +198,7 @@
       "best_price": 226.0,
       "best_bookmaker": "sportsbet",
       "edge": 0.13000000000000012,
-      "annualised_edge": 0.2949888712736226
+      "annualised_edge": 0.29589506656683184
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -214,7 +214,7 @@
       "best_price": 101.0,
       "best_bookmaker": "unibet",
       "edge": 0.11100000000000021,
-      "annualised_edge": 1.2073176022003174
+      "annualised_edge": 1.2243195166392669
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -230,7 +230,7 @@
       "best_price": 4.9,
       "best_bookmaker": "betfair_ex_au",
       "edge": 0.009400000000000075,
-      "annualised_edge": 0.07291291301825642
+      "annualised_edge": 0.07364490696027559
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -246,7 +246,7 @@
       "best_price": 21.0,
       "best_bookmaker": "unibet",
       "edge": 0.008000000000000007,
-      "annualised_edge": 0.016996269245695084
+      "annualised_edge": 0.017042652137795322
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -262,7 +262,7 @@
       "best_price": 23.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.01100000000000012,
-      "annualised_edge": -0.07983413329419209
+      "annualised_edge": -0.08057575709827791
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -278,7 +278,7 @@
       "best_price": 11.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.10899999999999999,
-      "annualised_edge": -0.5802641539813616
+      "annualised_edge": -0.5837805471840973
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -294,7 +294,7 @@
       "best_price": 15.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.11499999999999999,
-      "annualised_edge": -0.22771092480862898
+      "annualised_edge": -0.2282507513265014
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -310,7 +310,7 @@
       "best_price": 101.0,
       "best_bookmaker": "unibet",
       "edge": -0.29300000000000004,
-      "annualised_edge": -0.926324901605965
+      "annualised_edge": -0.9281636780306162
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -326,7 +326,7 @@
       "best_price": 11.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.29600000000000004,
-      "annualised_edge": -0.9286441986885658
+      "annualised_edge": -0.9304466533734811
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -342,7 +342,7 @@
       "best_price": 75.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.32499999999999996,
-      "annualised_edge": -0.9479992920852344
+      "annualised_edge": -0.9494680239683703
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -358,7 +358,7 @@
       "best_price": 24.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.3999999999999999,
-      "annualised_edge": -0.9785594525749524
+      "annualised_edge": -0.9793431493208314
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -374,7 +374,7 @@
       "best_price": 13.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.4670000000000001,
-      "annualised_edge": -0.7357581238037645
+      "annualised_edge": -0.7367080763170832
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -390,7 +390,7 @@
       "best_price": 23.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.494,
-      "annualised_edge": -0.7632719290976966
+      "annualised_edge": -0.764193141685569
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -406,7 +406,7 @@
       "best_price": 12.5,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.5125,
-      "annualised_edge": -0.995503029834031
+      "annualised_edge": -0.995732487687375
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -422,7 +422,7 @@
       "best_price": 450.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.55,
-      "annualised_edge": -0.9975371574491388
+      "annualised_edge": -0.9976764210886224
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -438,7 +438,7 @@
       "best_price": 31.0,
       "best_bookmaker": "unibet",
       "edge": -0.5660000000000001,
-      "annualised_edge": -0.8288977371062909
+      "annualised_edge": -0.8297132385348784
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -454,7 +454,7 @@
       "best_price": 81.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.6759999999999999,
-      "annualised_edge": -0.9077948015378213
+      "annualised_edge": -0.9083876638913738
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -470,7 +470,7 @@
       "best_price": 130.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.74,
-      "annualised_edge": -0.9999602458483827
+      "annualised_edge": -0.9999639639880984
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -486,7 +486,7 @@
       "best_price": 126.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.748,
-      "annualised_edge": -0.9458118519220535
+      "annualised_edge": -0.9462376604534812
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -502,7 +502,7 @@
       "best_price": 31.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.752,
-      "annualised_edge": -0.9476150180346437
+      "annualised_edge": -0.9480314168366025
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -518,7 +518,7 @@
       "best_price": 56.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.776,
-      "annualised_edge": -0.9577611795465384
+      "annualised_edge": -0.9581213324631854
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -534,7 +534,7 @@
       "best_price": 8.5,
       "best_bookmaker": "sportsbet",
       "edge": -0.8045,
-      "annualised_edge": -0.9683257081639154
+      "annualised_edge": -0.9686202329840176
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -550,7 +550,7 @@
       "best_price": 9.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.8200000000000001,
-      "annualised_edge": -0.9734031995420058
+      "annualised_edge": -0.9736629659204664
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -566,7 +566,7 @@
       "best_price": 10.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.83,
-      "annualised_edge": -0.9764318704332184
+      "annualised_edge": -0.9766696901200137
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -582,7 +582,7 @@
       "best_price": 46.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.862,
-      "annualised_edge": -0.9848378368493754
+      "annualised_edge": -0.9850087388624258
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -598,7 +598,7 @@
       "best_price": 34.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.864,
-      "annualised_edge": -0.9852988578682437
+      "annualised_edge": -0.9854657779301962
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -614,7 +614,7 @@
       "best_price": 90.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.91,
-      "annualised_edge": -0.9999999863940747
+      "annualised_edge": -0.9999999885844421
     },
     {
       "competition_key": "americanfootball_nfl_super_bowl_winner",
@@ -630,7 +630,7 @@
       "best_price": 22.0,
       "best_bookmaker": "betfair_ex_au",
       "edge": -0.9339999999999999,
-      "annualised_edge": -0.9999999986801804
+      "annualised_edge": -0.9999999989174082
     },
     {
       "competition_key": "basketball_nba_championship_winner",
@@ -646,7 +646,7 @@
       "best_price": 26.0,
       "best_bookmaker": "sportsbet",
       "edge": -0.948,
-      "annualised_edge": -0.9980759204843633
+      "annualised_edge": -0.9981082056650193
     }
   ],
   "unmatched": []
