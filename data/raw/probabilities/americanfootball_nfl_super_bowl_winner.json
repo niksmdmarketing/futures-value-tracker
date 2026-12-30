@@ -3,7 +3,7 @@
   "teams": [
     {
       "team": "Buffalo",
-      "probability": 0.23199999999999998
+      "probability": 0.233
     },
     {
       "team": "New England",
@@ -83,11 +83,11 @@
     },
     {
       "team": "Chicago",
-      "probability": 0.08199999999999999
+      "probability": 0.079
     },
     {
       "team": "Detroit",
-      "probability": 0.057999999999999996
+      "probability": 0.061
     },
     {
       "team": "Minnesota",
@@ -130,6 +130,6 @@
       "probability": 0.0
     }
   ],
-  "probability_sum": 0.997,
+  "probability_sum": 0.998,
   "suspect": false
 }
