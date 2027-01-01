@@ -3,15 +3,15 @@
   "teams": [
     {
       "team": "Boston",
-      "probability": 0.336
+      "probability": 0.33399999999999996
     },
     {
       "team": "Philadelphia",
-      "probability": 0.023
+      "probability": 0.022000000000000002
     },
     {
       "team": "New York",
-      "probability": 0.015
+      "probability": 0.01
     },
     {
       "team": "Toronto",
@@ -26,11 +26,11 @@
       "probability": 0.047
     },
     {
-      "team": "Indiana",
-      "probability": 0.003
+      "team": "Cleveland",
+      "probability": 0.002
     },
     {
-      "team": "Cleveland",
+      "team": "Indiana",
       "probability": 0.002
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "team": "Atlanta",
-      "probability": 0.006
+      "probability": 0.006999999999999999
     },
     {
       "team": "Miami",
@@ -51,7 +51,7 @@
     },
     {
       "team": "Orlando",
-      "probability": 0.001
+      "probability": 0.002
     },
     {
       "team": "Charlotte",
@@ -63,15 +63,15 @@
     },
     {
       "team": "Minnesota",
-      "probability": 0.046
+      "probability": 0.036000000000000004
     },
     {
       "team": "Okla City",
-      "probability": 0.019
+      "probability": 0.018000000000000002
     },
     {
       "team": "Denver",
-      "probability": 0.01
+      "probability": 0.012
     },
     {
       "team": "Portland",
@@ -83,7 +83,7 @@
     },
     {
       "team": "LA Lakers",
-      "probability": 0.026000000000000002
+      "probability": 0.025
     },
     {
       "team": "Phoenix",
@@ -103,25 +103,25 @@
     },
     {
       "team": "San Antonio",
-      "probability": 0.39299999999999996
+      "probability": 0.414
     },
     {
       "team": "Houston",
-      "probability": 0.039
-    },
-    {
-      "team": "Memphis",
-      "probability": 0.01
+      "probability": 0.038
     },
     {
       "team": "Dallas",
       "probability": 0.006
     },
     {
+      "team": "Memphis",
+      "probability": 0.009000000000000001
+    },
+    {
       "team": "New Orleans",
       "probability": 0.0
     }
   ],
-  "probability_sum": 0.998,
+  "probability_sum": 1.0,
   "suspect": false
 }
